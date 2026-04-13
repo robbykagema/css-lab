@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Adoption Agency</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Find Your Purr-fect Match</h1>
+    </header>
+
+    <main class="cat-container">
+        <div class="cat-card">
+            <img src="https://placekitten.com/300/200" alt="Siamese Cat">
+            <h2>Luna</h2>
+            <p>Breed: Siamese</p>
+            <button>Adopt Me</button>
+        </div>
+
+        <div class="cat-card">
+            <img src="https://placekitten.com/301/200" alt="Maine Coon">
+            <h2>Oliver</h2>
+            <p>Breed: Maine Coon</p>
+            <button>Adopt Me</button>
+        </div>
+
+        <div class="cat-card">
+            <img src="https://placekitten.com/302/200" alt="Tabby Cat">
+            <h2>Milo</h2>
+            <p>Breed: Tabby</p>
+            <button>Adopt Me</button>
+        </div>
+    </main>
+</body>
+</html>
